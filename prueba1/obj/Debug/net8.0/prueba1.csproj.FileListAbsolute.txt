@@ -1,0 +1,28 @@
+C:\Users\PEDRO\source\repos\prueba1\prueba1\bin\Debug\net8.0\prueba1.exe
+C:\Users\PEDRO\source\repos\prueba1\prueba1\bin\Debug\net8.0\prueba1.deps.json
+C:\Users\PEDRO\source\repos\prueba1\prueba1\bin\Debug\net8.0\prueba1.runtimeconfig.json
+C:\Users\PEDRO\source\repos\prueba1\prueba1\bin\Debug\net8.0\prueba1.dll
+C:\Users\PEDRO\source\repos\prueba1\prueba1\bin\Debug\net8.0\prueba1.pdb
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.AssemblyInfoInputs.cache
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.AssemblyInfo.cs
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.csproj.CoreCompileInputs.cache
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.dll
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\refint\prueba1.dll
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.pdb
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\prueba1.genruntimeconfig.cache
+C:\Users\PEDRO\source\repos\prueba1\prueba1\obj\Debug\net8.0\ref\prueba1.dll
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\bin\Debug\net8.0\prueba1.exe
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\bin\Debug\net8.0\prueba1.deps.json
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\bin\Debug\net8.0\prueba1.runtimeconfig.json
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\bin\Debug\net8.0\prueba1.dll
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\bin\Debug\net8.0\prueba1.pdb
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.AssemblyInfoInputs.cache
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.AssemblyInfo.cs
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.csproj.CoreCompileInputs.cache
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.dll
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\refint\prueba1.dll
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.pdb
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\prueba1.genruntimeconfig.cache
+C:\Users\Laptop Gamer\Downloads\oractico2 (1)\prueba1\obj\Debug\net8.0\ref\prueba1.dll
